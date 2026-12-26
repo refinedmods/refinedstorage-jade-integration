@@ -24,7 +24,10 @@ refinedarchitect {
     neoForge()
     publishing {
         maven = true
-        // TODO: Add the CurseForge and Modrinth project IDs once the projects exist.
+        curseForge = "1907309"
+        curseForgeRequiredDependencies = listOf("refined-storage", "jade")
+        modrinth = "bfp0vE1c"
+        modrinthRequiredDependencies = listOf("refined-storage", "jade")
     }
 }
 

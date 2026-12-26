@@ -13,5 +13,5 @@ jobs:
       project-name: 'Refined Storage - Jade Integration'
       mutation-testing: false
       javadoc: false
-      curseforge: false
-      modrinth: false
+      curseforge: true
+      modrinth: true

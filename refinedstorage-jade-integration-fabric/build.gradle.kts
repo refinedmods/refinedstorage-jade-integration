@@ -32,7 +32,10 @@ refinedarchitect {
     fabric()
     publishing {
         maven = true
-        // TODO: Add the CurseForge and Modrinth project IDs once the projects exist.
+        curseForge = "1907309"
+        curseForgeRequiredDependencies = listOf("fabric-api", "refined-storage", "jade")
+        modrinth = "bfp0vE1c"
+        modrinthRequiredDependencies = listOf("fabric-api", "refined-storage", "jade")
     }
 }
 
