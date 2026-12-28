@@ -30,8 +30,8 @@ base {
     archivesName.set("refinedstorage-jade-integration-common")
 }
 
-val refinedstorageVersion: String by project
-val jadeVersion: String by project
+val refinedstorageVersion = providers.gradleProperty("refinedstorageVersion").get()
+val jadeVersion = providers.gradleProperty("jadeVersion").get()
 
 dependencies {
     api("com.refinedmods.refinedstorage:refinedstorage-common:${refinedstorageVersion}")
