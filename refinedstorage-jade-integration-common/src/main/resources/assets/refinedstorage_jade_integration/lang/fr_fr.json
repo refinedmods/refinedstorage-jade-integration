@@ -1,10 +1,10 @@
 {
-  "jade.refinedstorage_jade_integration.active": "Active",
-  "jade.refinedstorage_jade_integration.inactive": "Inactive",
-  "jade.refinedstorage_jade_integration.energy_usage": "Energy usage per tick: %s",
-  "jade.refinedstorage_jade_integration.upgrades": "Upgrades",
+  "jade.refinedstorage_jade_integration.active": "Actif",
+  "jade.refinedstorage_jade_integration.inactive": "Inactif",
+  "jade.refinedstorage_jade_integration.energy_usage": "Consommation d'énergie par tick : %s",
+  "jade.refinedstorage_jade_integration.upgrades": "Améliorations",
   "config.jade.plugin_refinedstorage_jade_integration": "Refined Storage",
-  "config.jade.plugin_refinedstorage_jade_integration.active": "Device activeness",
-  "config.jade.plugin_refinedstorage_jade_integration.energy_usage": "Device energy usage",
-  "config.jade.plugin_refinedstorage_jade_integration.upgrades": "Device upgrades"
+  "config.jade.plugin_refinedstorage_jade_integration.active": "Activité de l'appareil",
+  "config.jade.plugin_refinedstorage_jade_integration.energy_usage": "Consommation d'énergie du périphérique",
+  "config.jade.plugin_refinedstorage_jade_integration.upgrades": "Améliorations du périphérique"
 }
